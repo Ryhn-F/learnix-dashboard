@@ -14,6 +14,7 @@ import { Label } from "@/components/ui/label";
 
 export default function Login() {
   const router = useRouter();
+
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <Card className="shadow-lg w-[400px] h-fit">
@@ -43,7 +44,7 @@ export default function Login() {
         <CardFooter>
           <Button
             type="submit"
-            onClick={() => router.push("/")}
+            onClick={() => router.push("/dashboard")}
             className="w-full"
           >
             Login
